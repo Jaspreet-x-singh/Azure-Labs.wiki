@@ -6,7 +6,7 @@
 
 ### Manage Azure AD objects
  • Create users and groups
-   [Create Users](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/add-users-azure-active-directory?context=azure/active-directory/users-groups-roles/context/ugr-context)
+  [Create Users](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/add-users-azure-active-directory?context=azure/active-directory/users-groups-roles/context/ugr-context)
  • manage user and group properties
  • manage device settings
  • perform bulk user updates
