@@ -5,8 +5,8 @@
 ## Manage Azure identities and governance (15-20%)
 
 ### Manage Azure AD objects
- • create users and groups
-   Study Link: [Create Users](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/add-users-azure-active-directory?context=azure/active-directory/users-groups-roles/context/ugr-context)
+ • Create users and groups
+   [Create Users](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/add-users-azure-active-directory?context=azure/active-directory/users-groups-roles/context/ugr-context)
  • manage user and group properties
  • manage device settings
  • perform bulk user updates
